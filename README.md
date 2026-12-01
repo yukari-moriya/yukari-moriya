@@ -14,9 +14,9 @@ COACHTECH でフルスタックWeb開発を学習中、web系エンジニア志�
 
 COACHTECH 教材のハンズオンで作成したリポジトリです。
 
-- [task-api-practice](https://github.com/<あなた>/task-api-practice) — タスク管理APIのCRUD実装（Laravel + REST API）
-- [auth-app-practice](https://github.com/<あなた>/auth-app-practice) — 認証機能の実装（Laravel Fortify）
-- [self-introduction-practice](https://github.com/<あなた>/self-introduction-practice) — 自己紹介ページ（HTML5）
+- [teamchat-app](https://github.com/yukari-moriya/teamchat-app) — タスク管理APIのCRUD実装（Laravel + REST API）
+- [auth-app-practice](https://github.com/yukari-moriya/auth-app-practice) — 認証機能の実装（Laravel Fortify）
+- [self-introduction-practice](https://github.com/yukari-moriya/self-introduction-practice) — 自己紹介ページ（HTML5）
 
 ## 🌱 これから挑戦したいこと
 
